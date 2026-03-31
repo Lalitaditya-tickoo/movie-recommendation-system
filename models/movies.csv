@@ -1,0 +1,201 @@
+movieId,title,genres,genres_clean
+1,The Shawshank Redemption,Mystery|Fantasy|Action,Mystery Fantasy Action
+2,The Godfather,Crime|Drama|Action,Crime Drama Action
+3,The Dark Knight,Comedy|Mystery,Comedy Mystery
+4,Pulp Fiction,Drama|Romance|Fantasy,Drama Romance Fantasy
+5,Forrest Gump,Sci-Fi,Sci-Fi
+6,Inception,Action|Drama,Action Drama
+7,The Matrix,Mystery|Crime,Mystery Crime
+8,Goodfellas,Comedy|Romance,Comedy Romance
+9,Interstellar,Horror|Crime|Romance,Horror Crime Romance
+10,The Silence of the Lambs,Horror|Mystery|Fantasy,Horror Mystery Fantasy
+11,Fight Club,Romance|Horror|Thriller,Romance Horror Thriller
+12,The Lord of the Rings,Comedy|Adventure,Comedy Adventure
+13,Star Wars,Adventure|Fantasy|Sci-Fi,Adventure Fantasy Sci-Fi
+14,The Green Mile,Comedy,Comedy
+15,Gladiator,Crime|Animation,Crime Animation
+16,Saving Private Ryan,Drama|Sci-Fi|Thriller,Drama Sci-Fi Thriller
+17,Schindlers List,Fantasy|Romance,Fantasy Romance
+18,The Departed,Adventure|Animation,Adventure Animation
+19,Whiplash,Fantasy|Adventure,Fantasy Adventure
+20,Django Unchained,Mystery|Comedy,Mystery Comedy
+21,The Prestige,Romance|Comedy|Mystery,Romance Comedy Mystery
+22,Memento,Action,Action
+23,Parasite,Mystery|Thriller,Mystery Thriller
+24,Joker,Sci-Fi,Sci-Fi
+25,The Wolf of Wall Street,Thriller|Mystery,Thriller Mystery
+26,Avengers Endgame,Comedy|Mystery,Comedy Mystery
+27,Titanic,Mystery,Mystery
+28,Jurassic Park,Drama|Mystery|Romance,Drama Mystery Romance
+29,The Lion King,Crime|Thriller|Adventure,Crime Thriller Adventure
+30,Back to the Future,Thriller|Comedy|Horror,Thriller Comedy Horror
+31,Toy Story,Crime,Crime
+32,Finding Nemo,Action|Sci-Fi,Action Sci-Fi
+33,Up,Mystery|Horror,Mystery Horror
+34,WALL-E,Romance|Drama|Mystery,Romance Drama Mystery
+35,Coco,Sci-Fi|Horror,Sci-Fi Horror
+36,Inside Out,Adventure|Sci-Fi,Adventure Sci-Fi
+37,Spirited Away,Animation,Animation
+38,Your Name,Adventure|Fantasy,Adventure Fantasy
+39,Akira,Animation|Drama|Crime,Animation Drama Crime
+40,Princess Mononoke,Crime,Crime
+41,The Truman Show,Animation,Animation
+42,Eternal Sunshine,Action,Action
+43,Her,Mystery|Romance|Drama,Mystery Romance Drama
+44,Ex Machina,Thriller|Comedy,Thriller Comedy
+45,Blade Runner 2049,Animation|Sci-Fi,Animation Sci-Fi
+46,Arrival,Animation|Mystery,Animation Mystery
+47,Dune,Drama,Drama
+48,Tenet,Adventure|Crime|Animation,Adventure Crime Animation
+49,Oppenheimer,Fantasy,Fantasy
+50,Everything Everywhere All at Once,Comedy,Comedy
+51,The Batman,Comedy|Animation,Comedy Animation
+52,No Country for Old Men,Crime,Crime
+53,There Will Be Blood,Drama,Drama
+54,Moonlight,Mystery|Romance,Mystery Romance
+55,Get Out,Fantasy|Drama|Comedy,Fantasy Drama Comedy
+56,Us,Horror|Animation|Comedy,Horror Animation Comedy
+57,Midsommar,Romance|Mystery,Romance Mystery
+58,Hereditary,Drama|Thriller|Fantasy,Drama Thriller Fantasy
+59,The Witch,Crime,Crime
+60,It Follows,Animation,Animation
+61,A Quiet Place,Action|Drama,Action Drama
+62,Mad Max Fury Road,Comedy|Thriller,Comedy Thriller
+63,John Wick,Fantasy,Fantasy
+64,Mission Impossible,Horror|Fantasy|Mystery,Horror Fantasy Mystery
+65,Top Gun Maverick,Horror|Animation|Crime,Horror Animation Crime
+66,The Social Network,Horror,Horror
+67,Moneyball,Romance|Animation|Fantasy,Romance Animation Fantasy
+68,The Big Short,Sci-Fi|Horror,Sci-Fi Horror
+69,Spotlight,Romance,Romance
+70,12 Years a Slave,Action|Thriller,Action Thriller
+71,Selma,Horror,Horror
+72,Hidden Figures,Drama,Drama
+73,The Help,Comedy|Romance|Action,Comedy Romance Action
+74,La La Land,Animation|Action|Romance,Animation Action Romance
+75,A Star Is Born,Thriller|Drama,Thriller Drama
+76,Bohemian Rhapsody,Comedy,Comedy
+77,Rocketman,Adventure|Thriller,Adventure Thriller
+78,The Grand Budapest Hotel,Horror|Comedy,Horror Comedy
+79,Isle of Dogs,Animation|Mystery,Animation Mystery
+80,Fantastic Mr Fox,Animation|Mystery|Drama,Animation Mystery Drama
+81,Moonrise Kingdom,Fantasy,Fantasy
+82,The Royal Tenenbaums,Crime|Adventure,Crime Adventure
+83,Rushmore,Action|Mystery,Action Mystery
+84,Lost in Translation,Action|Comedy|Fantasy,Action Comedy Fantasy
+85,Marriage Story,Sci-Fi|Fantasy,Sci-Fi Fantasy
+86,Manchester by the Sea,Action|Thriller|Adventure,Action Thriller Adventure
+87,Lady Bird,Comedy,Comedy
+88,Little Women,Mystery,Mystery
+89,Jojo Rabbit,Horror,Horror
+90,The Farewell,Romance,Romance
+91,Knives Out,Comedy|Fantasy,Comedy Fantasy
+92,Murder on the Orient Express,Romance|Animation|Drama,Romance Animation Drama
+93,Gone Girl,Comedy|Mystery,Comedy Mystery
+94,Zodiac,Action|Mystery|Horror,Action Mystery Horror
+95,Se7en,Comedy|Animation,Comedy Animation
+96,Shutter Island,Adventure|Fantasy|Crime,Adventure Fantasy Crime
+97,Prisoners,Fantasy|Comedy,Fantasy Comedy
+98,Nightcrawler,Action|Animation|Romance,Action Animation Romance
+99,Drive,Sci-Fi|Action,Sci-Fi Action
+100,Baby Driver,Thriller|Mystery,Thriller Mystery
+101,The Nice Guys,Horror,Horror
+102,Kiss Kiss Bang Bang,Adventure,Adventure
+103,In Bruges,Drama|Romance|Thriller,Drama Romance Thriller
+104,The Grand Budapest Hotel 2,Mystery|Action|Sci-Fi,Mystery Action Sci-Fi
+105,Snatch,Comedy|Fantasy|Thriller,Comedy Fantasy Thriller
+106,Lock Stock,Drama,Drama
+107,Trainspotting,Crime|Comedy,Crime Comedy
+108,Requiem for a Dream,Crime|Thriller,Crime Thriller
+109,American Beauty,Animation,Animation
+110,Good Will Hunting,Adventure|Animation,Adventure Animation
+111,Dead Poets Society,Horror|Comedy|Mystery,Horror Comedy Mystery
+112,A Beautiful Mind,Fantasy|Action,Fantasy Action
+113,The Imitation Game,Horror|Comedy,Horror Comedy
+114,The Theory of Everything,Crime|Romance,Crime Romance
+115,Walk the Line,Action,Action
+116,Ray,Mystery,Mystery
+117,Ratatouille,Mystery,Mystery
+118,The Incredibles,Mystery|Drama,Mystery Drama
+119,Monsters Inc,Crime,Crime
+120,Shrek,Drama|Horror,Drama Horror
+121,How to Train Your Dragon,Mystery|Thriller,Mystery Thriller
+122,Kung Fu Panda,Adventure|Sci-Fi|Fantasy,Adventure Sci-Fi Fantasy
+123,Ice Age,Fantasy|Adventure,Fantasy Adventure
+124,Madagascar,Thriller|Drama,Thriller Drama
+125,Despicable Me,Horror,Horror
+126,Zootopia,Romance|Horror,Romance Horror
+127,Moana,Crime|Horror,Crime Horror
+128,Frozen,Drama|Animation|Horror,Drama Animation Horror
+129,Tangled,Action|Horror,Action Horror
+130,Big Hero 6,Adventure|Crime|Animation,Adventure Crime Animation
+131,Wreck It Ralph,Drama|Mystery|Comedy,Drama Mystery Comedy
+132,Brave,Horror,Horror
+133,Cars,Crime,Crime
+134,The Iron Giant,Drama,Drama
+135,Coraline,Drama|Fantasy|Adventure,Drama Fantasy Adventure
+136,Kubo and the Two Strings,Romance,Romance
+137,Spider Verse,Adventure|Sci-Fi,Adventure Sci-Fi
+138,The Lego Movie,Mystery|Horror,Mystery Horror
+139,Cloudy with Meatballs,Crime|Fantasy,Crime Fantasy
+140,Megamind,Sci-Fi|Horror|Thriller,Sci-Fi Horror Thriller
+141,Puss in Boots,Animation,Animation
+142,Soul,Animation|Horror|Crime,Animation Horror Crime
+143,Luca,Adventure|Drama|Action,Adventure Drama Action
+144,Turning Red,Romance,Romance
+145,Encanto,Romance|Crime|Mystery,Romance Crime Mystery
+146,Elemental,Horror|Action|Romance,Horror Action Romance
+147,Lightyear,Adventure|Fantasy,Adventure Fantasy
+148,Onward,Crime|Sci-Fi|Thriller,Crime Sci-Fi Thriller
+149,The Good Dinosaur,Mystery|Crime|Action,Mystery Crime Action
+150,Bolt,Adventure|Animation,Adventure Animation
+151,Meet the Robinsons,Romance|Thriller|Comedy,Romance Thriller Comedy
+152,Home,Sci-Fi|Mystery|Horror,Sci-Fi Mystery Horror
+153,Boss Baby,Sci-Fi,Sci-Fi
+154,Trolls,Comedy|Adventure|Thriller,Comedy Adventure Thriller
+155,Sing,Thriller|Animation|Adventure,Thriller Animation Adventure
+156,Secret Life of Pets,Crime|Fantasy|Romance,Crime Fantasy Romance
+157,Ferdinand,Adventure,Adventure
+158,Smallfoot,Fantasy,Fantasy
+159,Abominable,Thriller|Animation,Thriller Animation
+160,My Neighbor Totoro,Crime,Crime
+161,Howls Moving Castle,Thriller,Thriller
+162,Ponyo,Crime|Sci-Fi|Drama,Crime Sci-Fi Drama
+163,The Wind Rises,Fantasy|Drama|Sci-Fi,Fantasy Drama Sci-Fi
+164,Grave of the Fireflies,Drama|Action,Drama Action
+165,Nausicaa,Crime|Drama|Mystery,Crime Drama Mystery
+166,Castle in the Sky,Action|Romance,Action Romance
+167,Kiki Delivery Service,Fantasy|Adventure,Fantasy Adventure
+168,Porco Rosso,Drama,Drama
+169,Whisper of the Heart,Romance|Crime,Romance Crime
+170,The Cat Returns,Fantasy|Crime,Fantasy Crime
+171,Arrietty,Adventure|Crime|Fantasy,Adventure Crime Fantasy
+172,From Up on Poppy Hill,Animation|Comedy,Animation Comedy
+173,When Marnie Was There,Animation|Crime|Fantasy,Animation Crime Fantasy
+174,Weathering with You,Crime,Crime
+175,Suzume,Romance|Thriller,Romance Thriller
+176,Ghost in the Shell,Thriller,Thriller
+177,Perfect Blue,Animation|Drama|Romance,Animation Drama Romance
+178,Paprika,Mystery|Adventure|Thriller,Mystery Adventure Thriller
+179,Tokyo Godfathers,Thriller|Horror|Animation,Thriller Horror Animation
+180,Belle,Mystery|Adventure|Romance,Mystery Adventure Romance
+181,Promare,Adventure|Mystery,Adventure Mystery
+182,Redline,Thriller|Romance,Thriller Romance
+183,Millennium Actress,Drama|Animation|Horror,Drama Animation Horror
+184,Dragon Ball Super Broly,Action,Action
+185,One Piece Film Red,Mystery|Horror,Mystery Horror
+186,Demon Slayer Mugen Train,Romance|Crime,Romance Crime
+187,Jujutsu Kaisen 0,Thriller|Crime|Horror,Thriller Crime Horror
+188,Your Name 2,Action,Action
+189,Akira 2,Mystery|Crime|Action,Mystery Crime Action
+190,Neo Tokyo,Animation|Thriller|Action,Animation Thriller Action
+191,Vampire Hunter D,Mystery|Adventure,Mystery Adventure
+192,Ninja Scroll,Horror|Drama,Horror Drama
+193,Cowboy Bebop Movie,Fantasy|Horror,Fantasy Horror
+194,Evangelion,Horror,Horror
+195,Fate Stay Night,Mystery,Mystery
+196,Sword Art Online Movie,Crime|Romance,Crime Romance
+197,Attack on Titan Movie,Adventure|Fantasy|Crime,Adventure Fantasy Crime
+198,My Hero Academia Movie,Animation,Animation
+199,Naruto The Last,Crime|Fantasy|Sci-Fi,Crime Fantasy Sci-Fi
+200,One Punch Man Special,Crime|Fantasy|Comedy,Crime Fantasy Comedy
